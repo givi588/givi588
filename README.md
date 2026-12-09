@@ -22,6 +22,12 @@ I wrote and testnet-validated a technical onboarding guide for educational crede
 
 ## Featured projects
 
+### Milo — Assistive communication app
+
+I built Milo for my sister to help her communicate everyday needs with visual cards. It's a personal Flutter and Dart project for children who do not use speech to communicate. It includes Georgian symbol boards, an editable sentence strip, and custom cards saved locally.
+
+[Read the Milo case study](https://givi588.github.io/givi-portfolio/#case-study-milo)
+
 ### Pandora: The Forbidden Gift
 
 An original first-person 3D puzzle set in a Greek-inspired temple. Opening Pandora’s box releases a stone bridge and starts a tremor. Closing the lid makes the crossing safe.
